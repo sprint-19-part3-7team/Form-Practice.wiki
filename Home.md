@@ -1,1 +1,1 @@
-Welcome to the Form-Practice wiki!
+- [🎨 Tailwind CSS 기본 세팅 (Vite 기준)](https://github.com/sprint-19-part3-7team/Form-Practice/wiki/01.-Tailwind-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)
